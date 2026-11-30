@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 05:30:35",
+  "updated_at": "2026-11-30 18:45:14",
   "repo": "hallabcdefg/tvbox-ysc-config",
   "sources": [
     {
@@ -42,7 +42,7 @@
       "name": "讴歌",
       "ok": true,
       "used_url": "(缓存)",
-      "error": "HTTPSConnectionPool(host='xn--dkw0c.v.nxog.top', port=443): Read timed out. (read timeout=15)",
+      "error": "HTTPSConnectionPool(host='xn--dkw0c.v.nxog.top', port=443): Max retries exceeded with url: /m/ (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'xn--dkw0c.v.nxog.top'. (_ssl.c:1018)\")))",
       "cached": true
     },
     {
@@ -63,9 +63,8 @@
       "id": "shiguang",
       "name": "拾光多仓",
       "ok": true,
-      "used_url": "(缓存)",
-      "error": "502 Server Error: Bad Gateway for url: http://xmbjm.fh4u.org/dc.txt",
-      "cached": true
+      "used_url": "http://xmbjm.fh4u.org/dc.txt",
+      "error": null
     },
     {
       "id": "tinghao",
